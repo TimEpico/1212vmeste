@@ -3,54 +3,101 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f3f0e9">
+  <meta name="theme-color" content="#f5f2eb">
   <meta name="description" content="Один год вместе. 12 декабря 2026 — наша маленькая большая дата.">
   <title>12.12 — наш первый год</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="topbar"><a class="wordmark" href="#home">12 / 12 <span>ONE YEAR, US</span></a><a class="toplink" href="#letter">письмо для тебя <span>↘</span></a></header>
+  <header class="topbar">
+    <a class="wordmark" href="#home">12 / 12 <span>один год вместе</span></a>
+    <nav aria-label="Разделы">
+      <a href="#photos">Наши моменты</a>
+      <a href="#letter">Письмо</a>
+    </nav>
+  </header>
   <main>
-    <section class="hero" id="home">
-      <div class="hero-kicker"><span class="dot"></span> НАША ГЛАВА ПЕРВАЯ · 2025—2026</div>
-      <h1>Один год.<br><em>И всё ещё</em><br>ты.</h1>
-      <div class="hero-bottom"><p>12 декабря 2025 —<br>12 декабря 2026</p><a class="round-link" href="#chapter" aria-label="Листать вниз">↓</a><p class="right-note">365 дней<br>моего любимого «мы»</p></div>
-      <span class="hero-stamp">VOL. 01<br>EST. 12·12·25</span>
-      <div class="orbit-heart" aria-hidden="true">♡</div>
+    <section class="hero page-width" id="home">
+      <div class="hero-copy">
+        <p class="hero-date">12 декабря 2025 — 12 декабря 2026</p>
+        <h1>Один год.<span>И всё ещё ты.</span></h1>
+        <p class="hero-note">365 дней, которые стали нашей историей.</p>
+        <div class="hero-actions">
+          <a class="primary-link" href="#photos">Смотреть наши фотографии <span aria-hidden="true">↘</span></a>
+          <a class="secondary-link" href="#letter">К письму</a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <img src="assets/photos/moment-05.jpg" alt="Мы вместе у моря на закате" fetchpriority="high" width="1200" height="940">
+        <figcaption><span>12·12</span><span>наш первый год</span></figcaption>
+      </figure>
+      <p class="hero-index" aria-hidden="true">Глава 01</p>
     </section>
-    <section class="chapter section-pad" id="chapter">
-      <div class="section-label">01 / МАЛЕНЬКАЯ ХРОНИКА</div>
-      <div class="chapter-grid"><h2>Как это<br>стало <em>нашим</em></h2><div class="chapter-copy"><p>Сначала — сообщения, шутки и разговоры обо всём на свете. Потом незаметно оказалось, что день уже хочется рассказать именно тебе.</p><p>За этот год обычные мелочи стали нашими: смешные подколы, внезапные «ты чего не спишь?» и вещи, которые мы храним просто потому, что они напоминают о нас.</p><span class="handwritten">и это только первая глава ↗</span></div></div>
-      <div class="memory-strip"><div class="memory-card card-one"><span>12:12</span><strong>тот самый<br>декабрь</strong><small>начало нашей истории</small></div><div class="memory-card card-two"><span>НАШ ЯЗЫК</span><strong>шутки,<br>понятные двоим</strong><small>лучший способ сказать «люблю»</small></div><div class="memory-card card-three"><span>МАЛЕНЬКОЕ</span><strong>бережём<br>воспоминания</strong><small>даже самые простые</small></div></div>
-    </section>
-    <section class="photos section-pad" aria-labelledby="photos-title">
-      <div class="section-label">02 / МЫ В КАДРЕ</div>
-      <div class="photos-heading"><h2 id="photos-title">Наши <em>моменты</em></h2><p>Несколько кадров из целого года,<br>который хочется пересматривать.</p></div>
-      <div class="photo-gallery">
-        <button class="photo photo-one" type="button" aria-label="Открыть фото: тихий хороший день"><img src="assets/photos/moment-01.jpg" alt="Мы вместе за столиком на открытом воздухе" loading="lazy"><span class="photo-label">тихий хороший день</span></button>
-        <button class="photo photo-two" type="button" aria-label="Открыть фото: вдвоём — уже событие"><img src="assets/photos/moment-02.jpg" alt="Мы нарядно одеты и стоим рядом" loading="lazy"><span class="photo-label">вдвоём — уже событие</span></button>
-        <button class="photo photo-three" type="button" aria-label="Открыть фото: мой любимый человек"><img src="assets/photos/moment-03.jpg" alt="Наша совместная фотография" loading="lazy"><span class="photo-label">мой любимый человек</span></button>
-        <button class="photo photo-four" type="button" aria-label="Открыть фото: просто быть рядом"><img src="assets/photos/moment-04.jpg" alt="Мы гуляем вместе в парке" loading="lazy"><span class="photo-label">просто быть рядом</span></button>
-        <button class="photo photo-five" type="button" aria-label="Открыть фото: и пусть таких вечеров будет больше"><img src="assets/photos/moment-05.jpg" alt="Мы вместе у моря на закате" loading="lazy"><span class="photo-label">и пусть таких вечеров будет больше</span></button>
-        <button class="photo photo-six" type="button" aria-label="Открыть фото: наша первая глава ♡"><img src="assets/photos/moment-06.jpg" alt="Мы обнимаемся на прогулке" loading="lazy"><span class="photo-label">наша первая глава ♡</span></button>
+
+    <section class="chapter section-width" id="chapter">
+      <div class="chapter-heading">
+        <p class="section-label">01 / наша история</p>
+        <h2>Как это стало<br>нашим</h2>
+      </div>
+      <div class="chapter-copy">
+        <p>Сначала — сообщения, шутки и разговоры обо всём на свете. Потом незаметно оказалось, что день уже хочется рассказать именно тебе.</p>
+        <p>За этот год обычные мелочи стали нашими: смешные подколы, внезапные «ты чего не спишь?» и вещи, которые мы храним просто потому, что они напоминают о нас.</p>
+      </div>
+      <div class="memory-strip">
+        <article class="memory-item"><span class="memory-index">01</span><div><h3>Тот самый декабрь</h3><p>Начало нашей истории</p></div></article>
+        <article class="memory-item"><span class="memory-index">02</span><div><h3>Наш язык</h3><p>Шутки, понятные только нам</p></div></article>
+        <article class="memory-item"><span class="memory-index">03</span><div><h3>Беречь маленькое</h3><p>Даже самые простые воспоминания</p></div></article>
       </div>
     </section>
-    <section class="quote-band"><span>МОЁ ЛЮБИМОЕ МЕСТО</span><p>— рядом <em>с тобой.</em></p><span class="quote-mark">“</span></section>
-    <section class="letter section-pad" id="letter">
-      <div class="section-label">03 / ТЕБЕ, МОЯ ЛЮБИМАЯ</div>
-      <div class="letter-wrap"><div class="letter-meta">ЛИЧНОЕ ПИСЬМО <span>12·12·2026</span></div><div class="letter-content"><p>Любимая,</p><p>с нашей первой годовщиной. За этот год ты стала для меня человеком, которому хочется первым писать хорошие новости, отправлять глупости и рассказывать даже то, что можно было бы оставить при себе.</p><p>Спасибо за твою нежность, за честность, за смех и за то, что рядом с тобой мне хорошо быть собой. Я люблю не только наши особенные дни — я люблю и самые обычные, потому что в них есть ты.</p><p>Пусть впереди будет ещё много наших дат, планов, случайных приключений и тихих вечеров. Я очень рад, что однажды у нас появилось это «мы».</p><p class="signoff">Люблю тебя. С нашим первым годом!<br><em>Твой парень ♡</em></p></div><div class="letter-seal">12<br><span>♡</span><br>12</div></div>
+
+    <section class="photos section-width" id="photos" aria-labelledby="photos-title">
+      <div class="photos-heading">
+        <p class="section-label">02 / мы в кадре</p>
+        <h2 id="photos-title">Наши моменты</h2>
+        <p class="photos-intro">Несколько кадров из целого года,<br>который хочется пересматривать.</p>
+      </div>
+      <div class="photo-gallery">
+        <button class="photo photo-one" type="button" aria-label="Открыть фото: тихий хороший день"><img src="assets/photos/moment-01.jpg" alt="Мы вместе за столиком на открытом воздухе" loading="lazy" width="900" height="1200"><span class="photo-label">тихий хороший день</span></button>
+        <button class="photo photo-two" type="button" aria-label="Открыть фото: вдвоём — уже событие"><img src="assets/photos/moment-02.jpg" alt="Мы нарядно одеты и стоим рядом" loading="lazy" width="900" height="1200"><span class="photo-label">вдвоём — уже событие</span></button>
+        <button class="photo photo-three" type="button" aria-label="Открыть фото: мой любимый человек"><img src="assets/photos/moment-03.jpg" alt="Наша совместная фотография" loading="lazy" width="1200" height="1200"><span class="photo-label">мой любимый человек</span></button>
+        <button class="photo photo-four" type="button" aria-label="Открыть фото: просто быть рядом"><img src="assets/photos/moment-04.jpg" alt="Мы гуляем вместе в парке" loading="lazy" width="900" height="1200"><span class="photo-label">просто быть рядом</span></button>
+        <button class="photo photo-five" type="button" aria-label="Открыть фото: и пусть таких вечеров будет больше"><img src="assets/photos/moment-05.jpg" alt="Мы вместе у моря на закате" loading="lazy" width="1200" height="940"><span class="photo-label">пусть таких вечеров будет больше</span></button>
+        <button class="photo photo-six" type="button" aria-label="Открыть фото: наша первая глава"><img src="assets/photos/moment-06.jpg" alt="Мы обнимаемся на прогулке" loading="lazy" width="1200" height="1200"><span class="photo-label">наша первая глава</span></button>
+      </div>
     </section>
-    <section class="ending"><p>ОДИН ГОД — ЭТО НАЧАЛО</p><h2>Дальше — <em>вместе.</em></h2><div class="ending-date">12 · 12 · 2026 <span>♥</span></div><a href="#home" class="backtop">вернуться к началу ↑</a></section>
+
+    <aside class="quote-note section-width" aria-label="Любимые слова">
+      <p class="section-label">моё любимое место</p>
+      <blockquote>— рядом <span>с тобой.</span></blockquote>
+    </aside>
+
+    <section class="letter section-width" id="letter">
+      <p class="section-label">03 / тебе, моя любимая</p>
+      <article class="letter-paper">
+        <div class="letter-meta"><span>Личное письмо</span><time datetime="2026-12-12">12·12·2026</time></div>
+        <div class="letter-content">
+          <p>Любимая,</p>
+          <p>с нашей первой годовщиной. За этот год ты стала для меня человеком, которому хочется первым писать хорошие новости, отправлять глупости и рассказывать даже то, что можно было бы оставить при себе.</p>
+          <p>Спасибо за твою нежность, за честность, за смех и за то, что рядом с тобой мне хорошо быть собой. Я люблю не только наши особенные дни — я люблю и самые обычные, потому что в них есть ты.</p>
+          <p>Пусть впереди будет ещё много наших дат, планов, случайных приключений и тихих вечеров. Я очень рад, что однажды у нас появилось это «мы».</p>
+          <p class="signoff">Люблю тебя. С нашим первым годом!<br><span>Твой парень ♡</span></p>
+        </div>
+        <span class="letter-mark" aria-hidden="true">12·12</span>
+      </article>
+    </section>
+
+    <section class="ending">
+      <p class="section-label">12·12·2026</p>
+      <h2>Дальше — вместе.</h2>
+      <p>И это только первая глава.</p>
+    </section>
   </main>
   <dialog class="photo-viewer" id="photo-viewer" aria-label="Просмотр фотографий">
     <div class="viewer-top"><span id="viewer-count" aria-live="polite"></span><button id="viewer-close" type="button" aria-label="Закрыть фото">×</button></div>
     <div class="viewer-image"><button id="viewer-prev" type="button" aria-label="Предыдущее фото">←</button><img id="viewer-photo" alt=""><button id="viewer-next" type="button" aria-label="Следующее фото">→</button></div>
     <p id="viewer-caption"></p><p class="viewer-hint">Листай стрелками · закрыть клавишей Esc</p>
   </dialog>
-  <footer><span>СДЕЛАНО С ЛЮБОВЬЮ</span><span>12 / 12 — НАША ДАТА</span></footer>
+  <footer><span>12 / 12 — наша дата</span><a href="#home">К началу ↑</a></footer>
   <script src="script.js" defer></script>
 </body>
 </html>

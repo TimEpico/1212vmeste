@@ -72,6 +72,7 @@ h1 span { display: block; margin-top: 8px; color: var(--accent); font-size: .73e
 .photo-gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
 .photo { aspect-ratio: 4/5; position: relative; overflow: hidden; min-width: 0; padding: 0; border: 0; background: #e2ddd3; text-align: left; cursor: zoom-in; }
 .photo img { display: block; width: 100%; height: 100%; object-fit: cover; transition: filter 160ms ease; }
+.photo-landscape img { object-fit: contain; background: #e2ddd3; }
 .photo:hover img { filter: brightness(.92); }
 .photo::after { content: ""; position: absolute; inset: 45% 0 0; background: linear-gradient(transparent, rgba(0, 0, 0, .48)); pointer-events: none; }
 .photo-label { position: absolute; z-index: 1; left: 16px; right: 12px; bottom: 15px; color: white; font: 12px var(--serif); }

@@ -30,11 +30,12 @@ h1, h2, h3, p, figure, blockquote { margin: 0; }
 h1 { max-width: 650px; font: 500 clamp(60px, 7.4vw, 94px)/.98 var(--serif); letter-spacing: -.045em; }
 h1 span { display: block; margin-top: 8px; color: var(--accent); font-size: .73em; letter-spacing: -.035em; }
 .hero-note { margin-top: 28px; color: var(--muted); font: 17px/1.6 var(--serif); }
-.hero-actions { display: flex; align-items: center; gap: 24px; margin-top: 32px; font-size: 13px; }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; margin-top: 32px; font-size: 13px; }
 .primary-link, .secondary-link { display: inline-flex; min-height: 44px; align-items: center; }
 .primary-link { border-bottom: 1px solid var(--ink); }
 .primary-link span { margin-left: 8px; color: var(--accent); }
 .secondary-link { color: var(--muted); }
+.music-toggle { min-height: 44px; padding: 0; border: 0; border-bottom: 1px solid currentColor; background: none; color: var(--accent); font: inherit; cursor: pointer; }
 .hero-photo { width: 100%; max-width: 410px; justify-self: end; padding: 10px 10px 0; background: var(--surface); box-shadow: 0 8px 26px rgba(48, 39, 27, .08); transform: rotate(1.2deg); }
 .hero-photo img { display: block; width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; object-position: 50% 50%; }
 .hero-photo figcaption { display: flex; justify-content: space-between; padding: 14px 3px 17px; font-family: var(--serif); }

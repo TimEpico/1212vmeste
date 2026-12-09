@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#f5f2eb">
   <meta name="description" content="Один год вместе. 12 декабря 2026 — наша маленькая большая дата.">
   <title>12.12 — наш первый год</title>
-  <link rel="stylesheet" href="style.css?v=24">
+  <link rel="stylesheet" href="style.css?v=25">
 </head>
 <body>
   <header class="topbar">
@@ -24,6 +24,7 @@
         <div class="hero-actions">
           <a class="primary-link" href="#photos">Смотреть наши фотографии <span aria-hidden="true">↘</span></a>
           <a class="secondary-link" href="#letter">К письму</a>
+          <button class="music-toggle" id="music-toggle" type="button" aria-pressed="false">♫ Включить песню</button>
         </div>
       </div>
       <figure class="hero-photo">
@@ -111,6 +112,7 @@
     <p id="viewer-caption"></p><p class="viewer-hint">Листай свайпом или стрелками</p>
   </dialog>
   <footer><span>12 / 12 — наша дата</span><a href="#home">К началу ↑</a></footer>
-  <script src="script.js?v=24" defer></script>
+  <audio id="background-music" src="assets/music/our-song.mp3" preload="none" loop></audio>
+  <script src="script.js?v=25" defer></script>
 </body>
 </html>

@@ -1,4 +1,19 @@
 'use strict';
+const music=document.querySelector('#background-music');
+const musicToggle=document.querySelector('#music-toggle');
+music.addEventListener('play',()=>{
+  musicToggle.textContent='♫ Пауза';
+  musicToggle.setAttribute('aria-pressed','true');
+});
+music.addEventListener('pause',()=>{
+  musicToggle.textContent='♫ Включить песню';
+  musicToggle.setAttribute('aria-pressed','false');
+});
+musicToggle.addEventListener('click',()=>{
+  if(music.paused) music.play().catch(()=>{ musicToggle.textContent='Не удалось включить песню'; });
+  else music.pause();
+});
+music.play().catch(()=>{});
 const photos=[...document.querySelectorAll('.photo')];
 const viewer=document.querySelector('#photo-viewer');
 const image=document.querySelector('#viewer-photo');

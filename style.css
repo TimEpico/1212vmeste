@@ -21,6 +21,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .wordmark { font: 500 14px var(--serif); letter-spacing: .01em; }
 .wordmark span { margin-left: 12px; color: var(--muted); font: 12px var(--sans); }
 nav { display: flex; gap: 28px; color: var(--muted); font-size: 13px; }
+nav a { display: inline-flex; min-height: 44px; align-items: center; }
 nav a:hover, footer a:hover { color: var(--accent); }
 .hero { min-height: 620px; padding-block: 64px 88px; display: grid; grid-template-columns: 1.06fr .82fr; gap: 72px; align-items: center; position: relative; }
 .hero-date, .section-label, .letter-meta, .hero-photo figcaption, .hero-index, footer, .viewer-top, .viewer-hint { font-size: 11px; letter-spacing: .035em; color: var(--muted); }
@@ -30,11 +31,12 @@ h1 { max-width: 650px; font: 500 clamp(60px, 7.4vw, 94px)/.98 var(--serif); lett
 h1 span { display: block; margin-top: 8px; color: var(--accent); font-size: .73em; letter-spacing: -.035em; }
 .hero-note { margin-top: 28px; color: var(--muted); font: 17px/1.6 var(--serif); }
 .hero-actions { display: flex; align-items: center; gap: 24px; margin-top: 32px; font-size: 13px; }
-.primary-link { padding-bottom: 8px; border-bottom: 1px solid var(--ink); }
+.primary-link, .secondary-link { display: inline-flex; min-height: 44px; align-items: center; }
+.primary-link { border-bottom: 1px solid var(--ink); }
 .primary-link span { margin-left: 8px; color: var(--accent); }
 .secondary-link { color: var(--muted); }
 .hero-photo { width: 100%; max-width: 410px; justify-self: end; padding: 10px 10px 0; background: var(--surface); box-shadow: 0 8px 26px rgba(48, 39, 27, .08); transform: rotate(1.2deg); }
-.hero-photo img { display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; object-position: 50% 50%; }
+.hero-photo img { display: block; width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; object-position: 50% 50%; }
 .hero-photo figcaption { display: flex; justify-content: space-between; padding: 14px 3px 17px; font-family: var(--serif); }
 .hero-photo figcaption span:first-child { color: var(--accent); font-family: var(--mono); }
 .hero-index { position: absolute; right: 0; bottom: 34px; font-family: var(--mono); }
@@ -130,7 +132,7 @@ footer a { color: var(--ink); }
   .photo-viewer { width: 100vw; height: 100dvh; padding: 12px 12px 20px; border: 0; }
   .viewer-image { height: calc(100% - 115px); gap: 7px; }
   .viewer-image img { max-width: calc(100% - 88px); max-height: 100%; }
-  .viewer-image button, .viewer-top button { width: 40px; height: 40px; flex-shrink: 0; }
+  .viewer-image button, .viewer-top button { width: 44px; height: 44px; flex-shrink: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

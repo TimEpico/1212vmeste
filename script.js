@@ -13,14 +13,6 @@ musicToggle.addEventListener('click',()=>{
   if(music.paused) music.play().catch(()=>{ musicToggle.textContent='Не удалось включить песню'; });
   else music.pause();
 });
-const envelope=document.querySelector('#envelope');
-const secretMessage=document.querySelector('#secret-message');
-envelope.addEventListener('click',()=>{
-  const isOpen=envelope.getAttribute('aria-expanded')==='true';
-  envelope.setAttribute('aria-expanded',String(!isOpen));
-  secretMessage.hidden=isOpen;
-  envelope.querySelector('span:last-child').textContent=isOpen?'Открыть конвертик':'Конвертик открыт';
-});
 const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
   if(entry.isIntersecting) { entry.target.classList.add('is-visible'); revealObserver.unobserve(entry.target); }
 }),{threshold:.12});

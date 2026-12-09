@@ -22,3 +22,15 @@ viewer.addEventListener('keydown',event=>{
   if(event.key==='ArrowRight'){event.preventDefault();showPhoto(current+1);}
   if(event.key==='ArrowLeft'){event.preventDefault();showPhoto(current-1);}
 });
+
+let start;
+image.addEventListener('touchstart', e => {
+  start = e.touches.length === 1 ? e.touches[0] : null;
+}, {passive:true});
+image.addEventListener('touchend', e => {
+  if (!start) return;
+  const dx = e.changedTouches[0].clientX - start.clientX;
+  const dy = e.changedTouches[0].clientY - start.clientY;
+  start = null;
+  if (Math.abs(dx) > Math.max(45, Math.abs(dy))) showPhoto(current + (dx < 0 ? 1 : -1));
+});
